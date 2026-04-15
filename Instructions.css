@@ -1,0 +1,118 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+:root{
+    --Body-backgroundColor: rgb(20, 69, 69);
+    --silver_fontColor: silver;
+    --black_fontColor: black;
+    --buttonColor: darkgrey;
+}
+
+body{
+    background-color: var(--Body-backgroundColor);
+}
+
+h1, h2, p{
+    color: var(--silver_fontColor);
+}
+
+/*____________________________________________________________________________________________________________________________*/
+
+
+.textBox{
+    border: solid black 2px;
+    height: 400px;
+    width: 300px;
+}
+
+.textBox h2{
+    display: flex;
+    justify-content: center;
+    margin: 0px 0px 40px 0px;
+}
+
+.textBox p{
+    margin: 0px 0px 0px 5px;
+    font-size: 17px;
+}
+
+.textBox{
+    margin: 0px 10px 0px 10px;
+    border-radius: 2%;
+
+}
+
+
+
+
+.headerContainer{
+
+    display: flex;
+    justify-content: center;
+    margin: 10px 0px 10px 0px;
+}
+
+.textBox_Container{
+    display: flex;
+    justify-content: center;
+
+    margin: 0px 0px 20px 0px;
+}
+
+
+
+
+
+
+
+
+
+
+
+/*________________________________________________________________________________________________*/
+
+
+
+
+
+.buttonContainer{
+    display: flex;
+    justify-content: center;    
+} 
+
+.selectionButton{
+    height: 65px;
+    width: 100px;
+
+    background-color: var(--buttonColor);
+
+    margin: 0px 5px;
+}
+
+.selectionButton a{
+    text-decoration: none;
+    color: var(--black_fontColor);
+}
+
+.selectionButton a:hover{
+    color: darkcyan;
+} 
+
+.selectionButton:hover{
+    height: 67px;
+    width:106px; 
+}
+
+
+
+/*________________________________________________________________________________________________*/
+
+
+
+
+
+
+

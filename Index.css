@@ -1,0 +1,20 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+:root{
+    --Body_Background-Color :rgb(20, 69, 69);
+    --textColor: silver; 
+}
+
+body{
+    background-color: var(--Body_Background-Color);
+    
+}
+
+
+h1, h2{
+    color: var(--textColor); 
+}
+
